@@ -1,7 +1,7 @@
-This directory is helpful, but also see VegCond-Sundarbans for a more thorough comparison of GEE and Landsat surface reflectance from EarthExplorer. In that dir, see Tim_GEE_Test_troubleshoot.R:
+### This directory is helpful, but also see VegCond-Sundarbans for a more thorough comparison of GEE and Landsat surface reflectance from EarthExplorer. In that dir, see Tim_GEE_Test_troubleshoot.R:
 
-* # Tim compared multiple GEE NDMI outputs (from single image all obs; and single image that screens for clouds) 
-# with each type of Landsat data (Collection 1 - Level 1, C1-L2; C2-L1; C2-L2)
+* ### Tim compared multiple GEE NDMI outputs (from single image all obs; and single image that screens for clouds) 
+### with each type of Landsat data (Collection 1 - Level 1, C1-L2; C2-L1; C2-L2)
 * Conclusion: GEE USGS Surface Reflectance Tier 1 uses Collection 1 - Level 2 (on-demand from EarthExplorer) imagery. So use that to check GEE scripts.  
 
 Some clarifications on Landsat Surface Reflectance in GEE. Note: there was a few messages on this topic in the #general thread (see 2/8/21), but they were incorrect and it fits better here.
